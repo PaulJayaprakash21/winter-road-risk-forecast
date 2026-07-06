@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+forecast_data.csv
+*.pdf
+risk_chart.png
+.env
+.venv/
